@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discord Bio</title>
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=dXqHadRFJP5dP_n1U9U_W1S3__BS1Mw6a9ia_C1HPKKwej0dSHuHlB3w1jug8I5h5NPfyKatVkNmFInCiiTC6_QArq9-90hFagUQ5WIwiMWPf7MBLPvl9_Ll7dVWFNWpy9flknpYIkUSO8Ahl-rZI6BfQ2nXdMOFzT8Xx3l2FG5i2NaeCzJJRuup8RPMPWLEBJJqo7XpyDOPQq2MfuWLWTG6k2qgqSUBE3h6Z1hIi8WR3WSISaSFUvpcGoxJZj6batI0j8QknBome4v3DiYEy4piAxRXXFtnoiKNVm7E3m-1saJn7UaR999wtnKi0p1j" charset="UTF-8"></script><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+    font-family:Inter,Arial,sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(-45deg,#0f172a,#111827,#1e293b,#0f172a);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+    color:white;
+}
+@keyframes bg{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+.card{
+    width:90%;
+    max-width:420px;
+    backdrop-filter:blur(20px);
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:24px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 20px 50px rgba(0,0,0,.35);
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+    50%{transform:translateY(-8px)}
+}
+
+.avatar{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    margin:auto;
+    background:url("https://picsum.photos/300") center/cover;
+    border:4px solid rgba(255,255,255,.2);
+}
+
+h1{
+    margin-top:18px;
+    font-size:32px;
+}
+
+.tag{
+    color:#9ca3af;
+    margin-top:6px;
+}
+
+.bio{
+    margin:18px 0;
+    line-height:1.6;
+}
+
+.badges{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+.badge{
+    padding:8px 14px;
+    border-radius:999px;
+    background:rgba(255,255,255,.1);
+}
+
+.links a{
+    display:block;
+    text-decoration:none;
+    color:white;
+    padding:14px;
+    margin-top:12px;
+    border-radius:14px;
+    background:rgba(255,255,255,.08);
+    transition:.3s;
+}
+
+.links a:hover{
+    transform:scale(1.04);
+    background:rgba(255,255,255,.18);
+}
+
+.music{
+    margin-top:18px;
+    padding:12px;
+    border-radius:14px;
+    background:rgba(255,255,255,.08);
+    font-size:14px;
+}
+
+.glow{
+    position:fixed;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:rgba(59,130,246,.15);
+    filter:blur(80px);
+    z-index:-1;
+}
+</style>
+</head>
+<body>
+
+<div class="glow"></div>
+
+<div class="card">
+    <div class="avatar"></div>
+
+    <h1>Kullanıcı Adın</h1>
+    <div class="tag">@username</div>
+
+    <p class="bio">
+        Buraya biyografini yaz. İlgi alanların, projelerin veya kısa bir mesaj.
+    </p>
+
+    <div class="badges">
+        <div class="badge">💻 Developer</div>
+        <div class="badge">🎮 Gamer</div>
+        <div class="badge">🚀 Creator</div>
+    </div>
+
+    <div class="links">
+        <a href="#">Instagram</a>
+        <a href="#">GitHub</a>
+        <a href="#">YouTube</a>
+        <a href="#">Discord Server</a>
+    </div>
+
+    <div class="music">
+        🎵 Şu an dinleniyor: Favori Şarkın
+    </div>
+</div>
+
+</body>
+</html>
